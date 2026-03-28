@@ -44,16 +44,12 @@ section{
     height: 40%;
 }
 .ks{
-    gap: 10px;
-    display: grid;
-    grid-template-areas:
-        "che . linke"
-        "bem bem bem";
+    display: flex;
+    justify-self: space-between;
 }
 .chek {
     display: flex;
-    justify-self: start;
-    grid-area: che;
+    justify-content: space-around;
 }
 .meme {
     font-size: 14px;
@@ -61,17 +57,72 @@ section{
     margin-right: 80px;
 }
 .linne{
-    font-size: 12px;
-    display: flex;
-    justify-self: end;
+  text-decoration: none;
+  font-weight: 400;
 }
 .buttom {
-    height: 50px;
-    width: 300px;
+    width: 100%;
+    height: 60px;
+    border: 1px solid #c3cfe2;
+    border-radius: 6px;
+    background: linear-gradient(145deg, #667eea, #764ba2);
+    color: #fff;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+.or-sec{
     display: flex;
-    align-items: center;
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    color: white;
+    justify-content: center;
+    gap: 5px;
+}
+.div-line{
+    display: flex;
+    background-color: #ddd;
+    height: 1px;
+    justify-self: stretch;
+}
+input {
+  padding: 1.5rem;
+  border: 1px solid #dbdce6;
+  border-radius: 5px
+}
+form{
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 1.5rem;
+  gap: 2rem;
+}
+svg {
+  border: 1px solid #dbdce6;
+  background-color: #f5f7fa;
+  padding: 15px;
+  width: 60px;
+  height: 60px;
+  border-radius: 100%;
+}
+h5{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  color: #919191;
+}
+.loginwit{
+    display: flex;
+    justify-content: center;
+}
+a,
+.reg-link {
+    color: #667eea;
+    text-decoration: none;
+}
+select {
     border: none;
+    background-color: #ddd;
+    width: 100%;
+    height: 40px;
     border-radius: 5px;
 }
